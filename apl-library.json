@@ -1,0 +1,20 @@
+{
+  "name": "pysen",
+  "package": "pysen",
+  "version": "1.0.0",
+  "title": "مكتبة pysen — مكتبة pysen للغة APL للغة APL",
+  "description": "مكتبة pysen للغة APL. كلمات عربية للغة APL تلف حزمة pysen.",
+  "entry": "pysen_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pysen"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pysen"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pysen"
+}
